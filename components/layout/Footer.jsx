@@ -112,7 +112,7 @@ export default function Footer() {
         <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-2 md:gap-4 text-text-secondary text-center">
           <p className="text-base md:text-lg flex flex-wrap items-center justify-center gap-2">
             <span>
-              © {new Date().getFullYear()} Elite Global School. All Rights
+              © {new Date().getFullYear()} Elite Global School. Run by V.M. Yoosuf Educational & Charitable Trust, Chennai. All Rights
               Reserved.
             </span>
 
