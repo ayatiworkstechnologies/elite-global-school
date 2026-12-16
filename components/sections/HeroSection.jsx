@@ -5,9 +5,18 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 
 const SLIDES = [
-  { desktop: "/banner/banner-04.png", mobile: "/banner/mob-banner-04.png" },
-  { desktop: "/banner/banner-2.webp", mobile: "/banner/banner-mob-2.webp" },
-  { desktop: "/banner/banner-1.webp", mobile: "/banner/banner-mob-1.webp" },
+  {
+    desktop: "/banner/egs.png",
+    mobile: "/banner/egs-mob.png",
+  },
+  {
+    desktop: "/banner/banner-2.webp",
+    mobile: "/banner/banner-mob-2.webp",
+  },
+  {
+    desktop: "/banner/banner-1.webp",
+    mobile: "/banner/banner-mob-1.webp",
+  },
 ];
 
 /* --- PAPER ROUND ROTATE ANIMATION --- */
@@ -16,7 +25,7 @@ const slideVariants = {
     clipPath: direction > 0 ? "inset(0 0 0 100%)" : "inset(0 100% 0 0)",
     // 3D Rotation like a page
     rotateY: direction > 0 ? 45 : -45,
-    scale: 1.1,
+    scale: 1,
     opacity: 0,
     transformOrigin: direction > 0 ? "right center" : "left center",
   }),
@@ -70,7 +79,10 @@ export default function HeroSlider() {
 
   return (
     // Perspective added to the container to make 3D rotations look real
-    <section className="relative w-full h-[100dvh] overflow-hidden bg-neutral-950 [perspective:1500px]">
+    <section
+      className="relative w-full h-[100dvh] md:h-auto overflow-hidden bg-neutral-950 [perspective:1500px]"
+      style={{ aspectRatio: "1920 / 900" }}
+    >
       {/* 1. THE NEXT.JS IMAGE CAROUSEL */}
       <AnimatePresence initial={false} custom={direction} mode="popLayout">
         <motion.div
@@ -90,7 +102,7 @@ export default function HeroSlider() {
             fetchPriority={index === 0 ? "high" : undefined}
             unoptimized
             sizes="100vw"
-            className="object-cover"
+            className="object-cover md:object-fill"
           />
           {/* Subtle overlay to enhance the 3D depth during the turn */}
           <div className="absolute inset-0 bg-black/10 pointer-events-none" />
