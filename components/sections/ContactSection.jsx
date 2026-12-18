@@ -184,6 +184,36 @@ export default function ContactSection() {
                   info@eliteglobalschools.com
                 </a>
               </div>
+              <div className="flex items-start gap-4 group">
+                <div className="w-5 h-5 shrink-0 mt-1 text-brand-secondary">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3 10 9-7 9 7v11H3z" />
+                    <path d="M9 21v-7h6v7" />
+                    <path d="M12 7v3" />
+                  </svg>
+                </div>
+
+                <div className="space-y-1">
+                  <p className="font-semibold text-brand-primary">
+                    Elite Global School.
+                  </p>
+                  <p className="text-base leading-relaxed text-gray-600">
+                    Run by V.M. Yoosuf Educational &amp; Charitable Trust,
+                    Chennai.
+                  </p>
+                </div>
+              </div>
             </div>
 
             {/* ── Campus Address Cards ── */}
@@ -304,9 +334,12 @@ export default function ContactSection() {
                     {current.address}
                   </p>
                   <a
-                    href={current.mapLink || `https://www.google.com/maps/search/${encodeURIComponent(
-                      current.address,
-                    )}`}
+                    href={
+                      current.mapLink ||
+                      `https://www.google.com/maps/search/${encodeURIComponent(
+                        current.address,
+                      )}`
+                    }
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1 mt-2 text-xs font-semibold text-brand-primary hover:text-brand-secondary transition-colors"
