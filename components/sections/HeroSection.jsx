@@ -6,8 +6,8 @@ import Image from "next/image";
 
 const SLIDES = [
   {
-    desktop: "/banner/elite-globlal-school.png",
-    mobile: "/banner/elite-global school-mob.png",
+    desktop: "/banner/web-banner.jpg",
+    mobile: "/banner/mob-banner.png",
   },
   {
     desktop: "/banner/banner-2.webp",
